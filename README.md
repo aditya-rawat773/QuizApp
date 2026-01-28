@@ -16,3 +16,11 @@ Timed quiz application for students built with **Jetpack Compose** and **Clean A
 - **Networking**: Retrofit
 - **Concurrency**: Coroutines & Flow
 
+
+## Screenshots
+<p align="center">
+  <img src="screenshots/start_screen.png" width="200" />
+  <img src="screenshots/active_quiz_1.png" width="200" />
+  <img src="screenshots/active_quiz_2.png" width="200" />
+  <img src="screenshots/result_screen.png" width="200" />
+</p>
