@@ -1,0 +1,9 @@
+# Default ignored files
+/shelf/
+/workspace.xml
+.idea/
+.gradle/
+build/
+.idea/*.xml
+.idea/libraries/*.xml
+.idea/copyright/*.xml
